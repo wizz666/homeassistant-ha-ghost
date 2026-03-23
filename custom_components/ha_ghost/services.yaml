@@ -1,0 +1,22 @@
+activate:
+  name: Activate Ghost
+  description: >
+    Activates ghost mode. Your home will start simulating your behavioral patterns.
+    Requires at least the minimum number of recorded days (default: 7).
+
+deactivate:
+  name: Deactivate Ghost
+  description: >
+    Deactivates ghost mode and cancels all scheduled simulated state changes.
+
+clear_patterns:
+  name: Clear Patterns
+  description: >
+    Deletes all recorded behavioral patterns and resets the learning phase.
+    Use this if your routines have changed significantly.
+
+preview:
+  name: Preview Today's Schedule
+  description: >
+    Sends a notification showing what ghost would simulate today,
+    including timing and probability for each event.

@@ -1,0 +1,33 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "HA Ghost setup",
+        "description": "HA Ghost learns your home's behavior and simulates it when you're away. No API key needed — everything runs locally.",
+        "data": {
+          "tracked_domains": "Domains to learn from",
+          "person_entities": "Person entities (auto-activate when all away)",
+          "away_entity": "Away override entity (optional)"
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "Only one HA Ghost instance is allowed."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "HA Ghost settings",
+        "data": {
+          "tracked_domains": "Domains to track",
+          "person_entities": "Person entities",
+          "away_entity": "Away override entity",
+          "min_days": "Minimum days before ghost can activate",
+          "jitter_minutes": "Time randomization (±minutes)",
+          "consistency_threshold": "Minimum pattern consistency (0.0–1.0)"
+        }
+      }
+    }
+  }
+}
